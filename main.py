@@ -14,3 +14,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Self-check: running this file validates the gate limits before writing.
