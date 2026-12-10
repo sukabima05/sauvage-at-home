@@ -16,6 +16,6 @@ Entry for the make.fun bounty [Sauvage at Home: One DIY Recipe](https://make.fun
 
 ## Selection
 
-Thirteen candidates were written and scored against the published judge brief; see `candidates.md`. The chosen line scored highest on the brief's first criteria.
+Thirteen candidate recipes were written and scored against the published judge brief; see `candidates.md`. The chosen recipe scored highest on the brief's first criteria.
 
 More about the competition: https://make.fun/bounty/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82

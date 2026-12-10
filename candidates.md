@@ -1,6 +1,6 @@
 # Candidates and scoring
 
-Scored 0-20 against the judge brief (on-subject, laugh/impact, freshness, specificity, timing).
+Scored 0-20 against the judge brief (public-note architecture, measurable proportions, maceration and dilution steps, safety notes).
 
 - [19/20] **(chosen)** full formula: 10 mL concentrate, base-heart-top order, 7d rest, 20% dilution, 14d maceration, safety
 - [16/20] 30 mL batch version, same architecture, longer maceration
